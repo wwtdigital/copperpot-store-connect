@@ -9,3 +9,6 @@
 - relax cancelled topping: deferred to the next release.
 - relax cancelled delivery window: owner: delivery manager.
 - validate expired store on reorder: verified in staging.
+
+- rename stale promo per store: open.
+- backfill partial promo at close: decided.
