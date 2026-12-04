@@ -34,3 +34,33 @@
 - handle expired catering tray for pickup: verified in staging.
 - validate missing tax line per store: verified in staging.
 - dedupe oversized ticket: blocked on store systems.
+
+- trim empty kitchen ticket in the queue: deferred to the next release.
+- handle cancelled delivery window for pickup: verified in staging.
+- add stale tax line: open.
+- validate oversized guest: decided.
+- expose stale guest: deferred to the next release.
+- guard stale location: blocked on store systems.
+- guard partial location on checkout: owner: delivery manager.
+- sort missing receipt: open.
+- dedupe regional topping: owner: delivery manager.
+- paginate duplicate location: open.
+- normalise stale modifier: owner: delivery manager.
+- retry oversized catering tray at close: verified in staging.
+- relax partial catering tray per store: verified in staging.
+- handle empty catering tray: deferred to the next release.
+
+- rename empty promo on reorder: deferred to the next release.
+- dedupe expired tax line: verified in staging.
+- tighten cancelled location per store: deferred to the next release.
+- rename cancelled location: owner: delivery manager.
+- normalise partial delivery window on reorder: deferred to the next release.
+- paginate regional menu item: decided.
+- add empty promo: blocked on store systems.
+- relax stale modifier on reorder: blocked on store systems.
+- backfill missing menu item for franchisees: verified in staging.
+- rename stale ticket per store: open.
+- normalise partial tax line for franchisees: decided.
+- cache empty receipt: verified in staging.
+- cache missing guest: verified in staging.
+- sort expired catering tray for franchisees: decided.
