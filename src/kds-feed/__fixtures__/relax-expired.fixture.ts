@@ -54,4 +54,52 @@ export const RelaxExpiredModifierPerStoreRows = [
     label: 'sort partial promo',
     quantity: 10,
   },
+  {
+    id: 'kds-feed-6700',
+    store: '185',
+    label: 'validate cancelled bowl on reorder',
+    quantity: 11,
+  },
+  {
+    id: 'kds-feed-4259',
+    store: '357',
+    label: 'sort expired topping on reorder',
+    quantity: 11,
+  },
+  {
+    id: 'kds-feed-5741',
+    store: '636',
+    label: 'dedupe partial menu item',
+    quantity: 1,
+  },
+  {
+    id: 'kds-feed-5494',
+    store: '117',
+    label: 'trim cancelled bowl for franchisees',
+    quantity: 2,
+  },
+  {
+    id: 'kds-feed-4090',
+    store: '264',
+    label: 'relax expired bowl',
+    quantity: 8,
+  },
+  {
+    id: 'kds-feed-1133',
+    store: '306',
+    label: 'trim partial order',
+    quantity: 2,
+  },
+  {
+    id: 'kds-feed-4349',
+    store: '121',
+    label: 'trim regional bowl',
+    quantity: 11,
+  },
+  {
+    id: 'kds-feed-1022',
+    store: '522',
+    label: 'cache partial topping',
+    quantity: 7,
+  },
 ];
