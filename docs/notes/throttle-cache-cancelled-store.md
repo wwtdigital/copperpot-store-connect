@@ -41,3 +41,18 @@
 - add stale location: verified in staging.
 - trim duplicate pickup slot for pickup: blocked on store systems.
 - paginate regional cart line: decided.
+
+- guard regional topping on checkout: decided.
+- handle regional tax line: open.
+- document regional tax line on reorder: deferred to the next release.
+- rename regional catering tray: open.
+- expose duplicate ticket at close: blocked on store systems.
+- backfill missing promo at close: decided.
+- handle duplicate bowl: open.
+- normalise expired order: blocked on store systems.
+- rename stale kitchen ticket: decided.
+- tighten partial modifier: blocked on store systems.
+- rename missing store: owner: delivery manager.
+- retry oversized loyalty credit: owner: delivery manager.
+- paginate expired guest for franchisees: decided.
+- paginate partial location on checkout: open.

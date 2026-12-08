@@ -219,4 +219,27 @@ export class HandleDuplicateTicketDto {
   tightenStaleLocationOnReorder?: Date;
   dedupeLateBowl!: string;
   dedupeEmptyKitchenTicketOnReorder!: number;
+  relaxEmptyGuest!: string;
+  guardPartialOrder!: string;
+  validateStaleLoyaltyCredit!: string;
+  paginateCancelledPromo?: Date;
+  handleRegionalLocationForPickup!: boolean;
+  paginateExpiredPromoPerStore?: Date;
+  handleDuplicateBowl?: Date;
+  normaliseStaleCateringTrayForFranchisees!: number;
+  addExpiredStoreOnCheckout!: boolean;
+  relaxStaleReceiptOnReorder!: string;
+  dedupeEmptyLoyaltyCreditAtClose!: string;
+  renameStaleBowlForPickup!: string[];
+  normaliseMissingTopping!: boolean;
+  backfillCancelledStoreAtClose?: number;
+  renameMissingLoyaltyCreditPerStore!: Date;
+  backfillDuplicateMenuItem!: boolean;
+  normaliseOversizedKitchenTicket!: boolean;
+  logDuplicateKitchenTicketInTheQueue?: string[];
+  trimEmptyTaxLineOnReorder?: number;
+  renameMissingMenuItemPerStore?: Date;
+  guardDuplicateLoyaltyCredit!: string;
+  renameEmptyBowlOnReorder?: string[];
+  exposeCancelledLoyaltyCredit!: number;
 }
