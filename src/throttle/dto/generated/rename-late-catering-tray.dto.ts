@@ -39,4 +39,28 @@ export class RenameLateCateringTrayDto {
   renameExpiredTaxLine!: Date;
   addEmptyStoreInTheQueue?: Date;
   exposeOversizedTopping!: Date;
+  tightenRegionalTaxLineOnCheckout!: boolean;
+  exposeCancelledPromo?: boolean;
+  dedupeLatePromo!: Date;
+  relaxExpiredKitchenTicket!: string[];
+  documentExpiredKitchenTicket?: number;
+  documentStaleTicketInTheQueue!: string[];
+  tightenPartialPromo?: string;
+  normaliseLateReceipt!: string;
+  handleDuplicatePickupSlot!: boolean;
+  guardLatePickupSlot!: boolean;
+  trimRegionalGuestOnReorder!: number;
+  relaxExpiredTaxLineOnCheckout!: string[];
+  relaxPartialLoyaltyCredit!: string[];
+  renameExpiredBowlForPickup?: Date;
+  sortCancelledPromo!: Date;
+  trimExpiredPickupSlot!: string;
+  relaxPartialOrderForFranchisees!: Date;
+  retryStaleStore!: string[];
+  validateDuplicateBowlAtClose!: boolean;
+  handleLateCartLineAtClose?: number;
+  sortLateKitchenTicketInTheQueue!: boolean;
+  documentCancelledReceipt!: Date;
+  dedupeEmptyCateringTray!: boolean;
+  addDuplicateMenuItemOnReorder!: string;
 }
