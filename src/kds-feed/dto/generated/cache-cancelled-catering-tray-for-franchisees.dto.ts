@@ -38,4 +38,15 @@ export class CacheCancelledCateringTrayForFranchiseesDto {
   renameLateStoreOnReorder?: boolean;
   tightenDuplicateMenuItemForFranchisees?: string[];
   trimCancelledTopping!: number;
+  cacheEmptyStore?: number;
+  retryStaleModifier!: boolean;
+  tightenDuplicateTaxLine!: string;
+  cacheDuplicateKitchenTicket?: boolean;
+  backfillOversizedTicketForFranchisees!: string;
+  tightenCancelledCateringTray!: Date;
+  relaxDuplicateBowl!: string;
+  documentLateLocation?: number;
+  guardRegionalBowl?: number;
+  sortOversizedMenuItem!: string;
+  renameDuplicateLocation?: number;
 }

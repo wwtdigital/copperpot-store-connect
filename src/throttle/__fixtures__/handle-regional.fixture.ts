@@ -216,4 +216,10 @@ export const HandleRegionalStorePerStoreRows = [
     label: 'guard partial pickup slot',
     quantity: 11,
   },
+  {
+    id: 'infra-4156',
+    store: '109',
+    label: 'dedupe duplicate bowl',
+    quantity: 11,
+  },
 ];
