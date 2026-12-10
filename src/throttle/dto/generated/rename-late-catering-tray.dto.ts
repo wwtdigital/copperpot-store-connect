@@ -63,4 +63,10 @@ export class RenameLateCateringTrayDto {
   documentCancelledReceipt!: Date;
   dedupeEmptyCateringTray!: boolean;
   addDuplicateMenuItemOnReorder!: string;
+  addLateMenuItemInTheQueue!: Date;
+  paginatePartialDeliveryWindowPerStore!: boolean;
+  cacheRegionalLocationOnReorder!: string;
+  addStaleGuestForPickup!: number;
+  normaliseStaleStore?: string[];
+  normaliseEmptyCateringTray?: Date;
 }
